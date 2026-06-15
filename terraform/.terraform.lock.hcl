@@ -22,21 +22,21 @@ provider "registry.terraform.io/hashicorp/google" {
 }
 
 provider "registry.terraform.io/hashicorp/google-beta" {
-  version     = "5.45.2"
-  constraints = "~> 5.0"
+  version     = "7.36.0"
+  constraints = "~> 7.36"
   hashes = [
-    "h1:XVF2ggQAZkpjLvSPbC1+AKsleIXOp10b84dWoHsEKUE=",
-    "zh:16b77bac5d1555b7f066ba8014f4fc8a6d0de64e252a1988d3fbb400984a4b19",
-    "zh:1b13f515c4809343840aed8265915cc4191f138bdab5a8c5e1f542fdfc69989f",
-    "zh:1dcce4309aeab7c88fd36aea664d57e620d8a413b967ce513a5a866e8de901f2",
-    "zh:24db65d7929f2a731e9cac1750c569cb4528b312ef182a5e2e8c0cf008d8a71b",
-    "zh:28c0b9e68d97570f03b2c4770607701580055bcba50069efd145954aa13b23e4",
-    "zh:3a898a1ad1569f6486a2bc20014087284c8cab919bc8f155833de5128ccd12eb",
-    "zh:4eed99cfb9daada70f813f2cedcf490d3097de1ccb9b391fc451ecc46509c067",
-    "zh:888c4cb1f13b23674ba1091835dd3f1bff5d8e7729ef302183d8d01233819e54",
-    "zh:8baae3b949f6e9505425f5fa4785de786e9cedc4c3f3ad906d8ed560bd2e39c6",
-    "zh:cf2c8928b764592fa2cd14a9f109d01cd0a92049a4fca9d0a74cf2fe588364e2",
-    "zh:edff09394f5bd0b278a4adc800a31b7f150249a1ea92ca273ccf4acd25be3f63",
+    "h1:xOyyGJODhawZbKfrPYTzIRLyEJyZMgPawdgP5eAn7xc=",
+    "zh:0718a078afea626bec971fa33a8ec69a32b4bff1dc7afc196c0ae26caa277183",
+    "zh:246881a4d9124c7c511ab9ad8d3250f60e97bdf1dd9ab52ba5b51c196c090a5d",
+    "zh:2ff21b26d707ff5851a5ab70a22e015f69bcfc33038095eb2c5d4fbe81eb854d",
+    "zh:304f45c3114c63aded5f5f048cfb0cb5493b7e7e5afcdf4afe9711f9c00b2464",
+    "zh:3cbd9c3070d6713013ca936d629621ea82a7c92d6443a036c878d51e82d2e3d6",
+    "zh:8128c79a3d347d96553adbb1564933e0cb8c6d26d1dce91e6f1d1406b331839e",
+    "zh:9fbcdfd978bc153ad621f1fb87a45ea855ebbf2731b56f2fc97767bf729a694d",
+    "zh:b6b99d560652830aec82366426d3f9f777f407c34ffd3376245199f1a3c74dc5",
+    "zh:cc8d690487242986d258bcf2a864b665df6b9e05cc289d3c72d384a95f012f6b",
+    "zh:d62c79137c8634d94e9a41be76a31f5eedbae47b7053443bb278566fcf8412f3",
+    "zh:e26faf72573371b7e4d990feeb458e0746e2d1462eeb20f75807014d414ff82e",
     "zh:f569b65999264a9416862bca5cd2a6177d94ccb0424f3a4ef424428912b9cb3c",
   ]
 }
